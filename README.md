@@ -20,7 +20,7 @@ Proyek ini membandingkan empat pendekatan pencarian median dalam Python untuk ke
 ## Cara Menjalankan
 
 Jalankan semua tahap sekaligus:
-
+```bash
 python runner.py
 
 ## Cara Menjalankan
