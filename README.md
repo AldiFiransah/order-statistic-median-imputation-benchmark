@@ -21,5 +21,20 @@ Proyek ini membandingkan empat pendekatan pencarian median dalam Python untuk ke
 
 Jalankan semua tahap sekaligus:
 
+python runner.py
+
+## Cara Menjalankan
+
+Jalankan satu persatu:
+
 ```bash
 python runner.py
+python test_algoritma.py
+python benchmark.py
+python analisis.py
+python imputasi_demo.py
+
+!zip -r hasil.zip hasil
+from google.colab import files
+files.download("hasil.zip")
+```
